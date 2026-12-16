@@ -1,0 +1,1 @@
+"""Provide safe arithmetic calculations."""
